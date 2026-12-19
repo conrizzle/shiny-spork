@@ -1,5 +1,5 @@
 # Reference this view as orders
-description: Orders, edited on the UAT branch
+description: Orders, changed in git on the UAT branch
 
 schema: public
 
