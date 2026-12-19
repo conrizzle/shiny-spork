@@ -1,5 +1,6 @@
 # Reference this view as orders
 schema: public
+description: Orders, changed only in git
 
 dimensions:
   status: {}
