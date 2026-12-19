@@ -1,4 +1,6 @@
 # Reference this view as users
+description: Users, edited on the UAT branch
+
 schema: public
 
 dimensions:
