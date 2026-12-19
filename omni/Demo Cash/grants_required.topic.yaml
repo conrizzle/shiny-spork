@@ -1,0 +1,7 @@
+base_view: users
+# this is the grants_required topic
+label: Grants Required
+
+required_access_grants: [ foo&bar | baz&bop ]
+
+joins: {}

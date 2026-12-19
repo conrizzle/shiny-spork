@@ -1,0 +1,13 @@
+access_grants:
+  foo:
+    user_attribute: foo
+    allowed_values: [ "true" ]
+  bar:
+    user_attribute: bar
+    allowed_values: [ "true" ]
+  baz:
+    user_attribute: baz
+    allowed_values: [ "true" ]
+  bop:
+    user_attribute: bop
+    allowed_values: [ "true" ]

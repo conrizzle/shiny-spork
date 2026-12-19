@@ -1,0 +1,4 @@
+fields: [ users.age, users.id ]
+
+# this is the users topic
+joins: {}
