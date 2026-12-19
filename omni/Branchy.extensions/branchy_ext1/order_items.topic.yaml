@@ -1,0 +1,3 @@
+# this is the order_items topic
+fields: [ order_items.*, -order_items.count, users.*, -users.age, users.gender ]
+removed_fields: [ users.traffic_source ]
