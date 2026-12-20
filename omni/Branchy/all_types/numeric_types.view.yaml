@@ -1,6 +1,7 @@
 # Reference this view as all_types__numeric_types
 schema: all_types
 table_name: numeric_types
+description: Edited in GitHub for the webhook UAT
 
 dimensions:
   bigint: {}
